@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0485-max-consecutive-ones](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
