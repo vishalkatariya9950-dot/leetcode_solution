@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0485-max-consecutive-ones) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Hash Table
 |  |
@@ -32,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0169-majority-element) |
+## Two Pointers
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
