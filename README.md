@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0485-max-consecutive-ones) |
@@ -49,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0054-spiral-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
