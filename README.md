@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0169-majority-element) |
 | [0485-max-consecutive-ones](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0485-max-consecutive-ones) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -59,4 +60,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/vishalkatariya9950-dot/leetcode_solution/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
